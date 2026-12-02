@@ -1,0 +1,9 @@
+1. pip install -r requirements.txt
+2. Renommer .env.example en .env et mettre SECRET_KEY (une longue suite au hasard)
+3. python app.py
+4. Ouvrir http://127.0.0.1:5000
+5. Au premier lancement, le site demande de créer le compte administrateur.
+   Faites-le tout de suite. Ensuite, l'administrateur crée les autres comptes dans « Comptes ».
+
+Les commandes et les comptes sont dans commandes.db : le sauvegarder régulièrement.
+Ne jamais partager le fichier .env.
